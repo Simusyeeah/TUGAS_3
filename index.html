@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartu Profil Pribadi</title>
+
+  <style>
+    /* 1️⃣ CSS Reset dan Box Model Terbaik */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* 2️⃣ Styling utama untuk kartu profil */
+    #profile-card {
+      width: 300px;
+      background-color: #f3f7ff;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      margin: 50px auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      font-family: Arial, sans-serif;
+    }
+
+    /* 3️⃣ Gambar Profil */
+    #profile-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      object-fit: cover;      /* menjaga proporsi gambar */
+      object-position: center;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* 4️⃣ Nama dan Role */
+    #profile-card h1 {
+      font-size: 1.5rem;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .role {
+      color: #0077cc;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    /* 🆕 Deskripsi tambahan */
+    .description {
+      font-size: 0.9rem;
+      color: #555;
+      line-height: 1.4;
+      padding: 10px;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      background-color: #ffffff;
+      margin-bottom: 20px;
+    }
+
+    /* 5️⃣ Tombol */
+    .btn-primary, .btn-secondary {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background-color: #0077cc;
+      color: rgb(234, 242, 247);
+    }
+
+    .btn-primary:hover {
+      background-color: #005fa3;
+    }
+
+    .btn-secondary {
+      background-color: #e0e0e0;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background-color: #cfcfcf;
+    }
+
+    /* 6️⃣ Link Sosial (jika ada tambahan nanti) */
+    .social-links {
+      margin-top: 20px;
+    }
+
+    .social-links a {
+      display: block;
+      color: #00cc2c;
+      text-decoration: none;
+      margin: 5px 0;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      color: #00a331;
+    }
+  </style>
+</head>
+<body>
+  <main id="profile-card">
+    <img src="pictcard.jpeg" alt="Foto Profil">
+    <h1>Mustofa Achmad</h1>
+    <p class="role">Web Developer Junior</p>
+
+    <!-- 🆕 Tambahan penjelasan -->
+    <p class="description">
+      Saya seorang <strong>Web Developer Junior</strong> yang antusias mempelajari pengembangan antarmuka web modern.
+      Fokus saya adalah memahami dasar <em>HTML, CSS,</em> dan <em>JavaScript</em> untuk membangun tampilan website yang responsif dan menarik.
+    </p>
+
+    <a href="https://github.com/Simusyeeah" class="btn-secondary">GitHub</a>
+    <a href="https://www.instagram.com/simusyeeah?igsh=ODNyNmsweDFob3Q1" class="btn-primary">Instagram</a>
+  </main>
+</body>
+</html>
